@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "492167262461",
+    "project_id": "actividadsem6",
+    "storage_bucket": "actividadsem6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492167262461:android:e4ab6a61d36a09858c4e94",
+        "android_client_info": {
+          "package_name": "com.example.aplicacionsemana6"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCA_W7-fN-6qnTiMBpTVxjPw_u2KQnRfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
